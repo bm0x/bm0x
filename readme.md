@@ -155,8 +155,8 @@
   </thead>
   <tbody>
     <tr><td><a href="https://github.com/bm0x/bm0x"><code>bm0x/bm0x</code></a></td><td><code>bm0x/Onirion-Dev</code></td></tr>
-    <tr><td><a href="https://github.com/bm0x/KubeControlMC"><code>bm0x/KubeControlMC</code></a></td><td><code>bm0x/Onirion-Prod</code></td></tr>
-    <tr><td><a href="https://github.com/bm0x/MorphicOS-Dev"><code>bm0x/MorphicOS-Dev</code></a></td><td><code>bm0x/SynaptIQ-Core</code></td></tr>
+    <tr><td><a href="https://github.com/bm0x/MorphicOS-Dev"><code>bm0x/MorphicOS-Dev</code></a></td><td><code>bm0x/Onirion-Prod</code></td></tr>
+    <tr><td><a href="https://github.com/bm0x/KubeControlMC"><code>bm0x/KubeControlMC</code></a></td><td><code>bm0x/SynaptIQ-Core</code></td></tr>
     <tr><td><a href="https://github.com/bm0x/MetroSlashOS"><code>bm0x/MetroSlashOS</code></a></td><td><code>bm0x/Onirion-Mini</code></td></tr>
     <tr><td><a href="https://github.com/bm0x/KubeControlPlugin"><code>bm0x/KubeControlPlugin</code></a></td><td><code>bm0x/zorus-landing</code></td></tr>
     <tr><td><a href="https://github.com/bm0x/hyprwin"><code>bm0x/hyprwin</code></a></td><td><code>bm0x/dty-fy</code></td></tr>
